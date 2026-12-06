@@ -197,9 +197,10 @@ function drawLeadArt(x: number, y: number, w: number, h: number): void {
   const jy = y + 78;
   tri(jx, jy + 10, jx + 150, jy + 2, jx + 150, jy + 18, INK); // fuselage
   tri(jx + 150, jy + 2, jx + 196, jy + 8, jx + 150, jy + 18, INK); // nose
-  tri(jx + 60, jy + 8, jx + 96, jy + 44, jx + 116, jy + 10, INK); // main wing
-  tri(jx + 20, jy + 6, jx + 40, jy - 22, jx + 56, jy + 8, INK); // tail fin
-  tri(jx + 128, jy + 12, jx + 150, jy + 30, jx + 150, jy + 14, INK); // tailplane
+  tri(jx + 112, jy + 3, jx + 128, jy - 8, jx + 142, jy + 3, WHITE); // canopy
+  tri(jx + 70, jy + 8, jx + 96, jy + 38, jx + 128, jy + 10, INK); // swept main wing
+  tri(jx + 24, jy + 6, jx + 40, jy - 16, jx + 54, jy + 8, INK); // tail fin
+  tri(jx + 128, jy + 12, jx + 148, jy + 28, jx + 150, jy + 14, INK); // tailplane
   // drone boat on the water
   const bx = x + 96;
   const by = y + Math.floor(h * 0.8);
